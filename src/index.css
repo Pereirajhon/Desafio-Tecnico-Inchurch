@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+
+#root {
+  --background-primary : rgb(255 249 246/1); 
+  --text-primary: #000000;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+html {
+  @media (max-width: 1080px) {
+    font-size: 93.75%;
+  }
+
+
+  @media (max-width : 760px) {
+    font-size: 87.5%;
+  }
+}
+
+body{
+  background-color: var(--background-primary) ;
+  color: var(--text-primary);
+  font-family: Helvetica-W01-Light,sans-serif;
+}
